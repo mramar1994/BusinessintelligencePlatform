@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BI Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">BI Platform</div>
+    <nav>
+      <a href="#" class="active">Explore</a>
+      <a href="#">Dashboards</a>
+      <a href="#">Connections</a>
+    </nav>
+    <div class="user">Demo User</div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h3>Fields</h3>
+      <p class="hint">Drag a field onto a shelf to build a chart.</p>
+      <ul id="fields" class="fields"></ul>
+    </aside>
+
+    <section class="builder">
+      <div class="shelves">
+        <div class="shelf" data-shelf="rows">
+          <label>Rows</label>
+          <div class="dropzone" data-zone="rows"></div>
+        </div>
+        <div class="shelf" data-shelf="columns">
+          <label>Columns</label>
+          <div class="dropzone" data-zone="columns"></div>
+        </div>
+        <div class="shelf" data-shelf="values">
+          <label>Values</label>
+          <div class="dropzone" data-zone="values"></div>
+        </div>
+      </div>
+
+      <div class="chart-area">
+        <div class="chart-header">
+          <h2 id="chartTitle">Pick a chart</h2>
+          <select id="chartType">
+            <option value="auto">Auto</option>
+            <option value="bar">Bar</option>
+            <option value="line">Line</option>
+            <option value="table">Table</option>
+          </select>
+        </div>
+        <div id="chart" class="chart"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
